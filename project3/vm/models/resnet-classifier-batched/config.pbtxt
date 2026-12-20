@@ -1,0 +1,4 @@
+name: "resnet-classifier-batched"
+backend: "onnxruntime"
+max_batch_size : 4
+dynamic_batching { }
